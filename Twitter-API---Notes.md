@@ -1,5 +1,3 @@
-# Twitter API
-
 This page contains various pieces of information about the Twitter API.
 
 It's intended to serve as a quick, high-level overview of the *Basics* section found in the official [Twitter docs](https://developer.twitter.com/en/docs).
