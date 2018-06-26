@@ -1,5 +1,3 @@
-# Comparison of Twitter SDKs
-
 (Compiled on June 6, 2018)
 
 &nbsp; | Tweepy | Twarc | Twitter4J | Ruby Gem
