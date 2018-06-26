@@ -1,5 +1,3 @@
-# TweetCrawler (Java)
-
 This page contains notes about the various parts of the [TweetCrawler](https://github.com/qcri/tweetCrawler) written in Java.
 
 * This Java-based implementation of a tweet crawler can be used as a reference implementation
