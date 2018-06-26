@@ -1,5 +1,3 @@
-# Python Crawler (Reference)
-
 These notes apply to a reference implementation of a tweet crawler used by another team at QCRI.
 
 * Code makes use of `tweepy.streaming` module for Twitter Streaming API
