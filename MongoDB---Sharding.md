@@ -96,3 +96,4 @@ Blue = read/write operations on the sharded collection
 
 Red  = read/write operations on the non-sharded collection
 
+See also: [MongoDB - Sharding Strategies](https://github.com/qcrisw/tweet-crawler/wiki/MongoDB---Sharding-Strategies)
